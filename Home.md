@@ -1,6 +1,6 @@
 Welcome to the gsoc16_improved-multi-lingual wiki!
 
-## Project reviewed timeline
+## Reviewed Project Timeline
 
 ### week 1 (2016/07/03 - 2016/07/09):
 
