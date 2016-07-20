@@ -40,6 +40,7 @@ Welcome to the gsoc16_improved-multi-lingual wiki!
 ### week 7 and last days (2016/08/14 - end):
 
 - Implement "help" content.
+- Implement "wiki" page with all 3º party requirements.
 - Language strings need to be alpha ordered in ini files.
 - Javascript/PHP Error catching
 - Graphical and usability review
