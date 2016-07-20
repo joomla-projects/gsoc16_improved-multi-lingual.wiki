@@ -36,11 +36,11 @@ Welcome to the gsoc16_improved-multi-lingual wiki!
 - Component needs to work with all Joomla 3.x supported db versions (mysql, postgresql, sqlazure)
 - Component needs to work with all Joomla 3.x supported php versions (5.3.10+)
 - Component needs to work with new install AND upgrade process
+- Implement "wiki" page with all 3º party requirements.
 
 ### week 7 and last days (2016/08/14 - end):
 
 - Implement "help" content.
-- Implement "wiki" page with all 3º party requirements.
 - Language strings need to be alpha ordered in ini files.
 - Javascript/PHP Error catching
 - Graphical and usability review
