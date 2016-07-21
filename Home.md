@@ -22,6 +22,7 @@ Welcome to the gsoc16_improved-multi-lingual wiki!
 - Implement block changing reference language (just view)
 - Implement copy feature by auto-filling fields with reference data
 - Implement change languages in the side by side
+- Implement Close button with reference and target item checkout (added 21/07/2016)
 
 ### week 5 (2016/07/31 - 2016/08/06):
 
