@@ -1,5 +1,11 @@
 Welcome to the gsoc16_improved-multi-lingual wiki!
 
+## Project goal
+
+The goal of my project is to improve a multi-lingual site's back-end, meaning that besides having several content (articles, menu items, categories, contacts, etc.) separated by default, one can associate content languages with those items side-by-side to avoid tedious replication tasks of going back and forth to apply changes.
+
+Reference: https://summerofcode.withgoogle.com/projects/#5929290470260736
+
 ## Reviewed Project Timeline
 
 ### week 1 (2016/07/03 - 2016/07/09):
