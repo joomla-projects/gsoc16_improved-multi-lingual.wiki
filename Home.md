@@ -35,6 +35,7 @@ Reference: https://summerofcode.withgoogle.com/projects/#5929290470260736
 
 - Create a new item (article, contact, etc.) by changing language or directly on list view
 - Create a new section (category, etc.) by changing language or directly on list view
+- 3º party flexibility review after side by side + list stuff
 
 ### week 6 (2016/08/07 - 2016/08/13):
 
