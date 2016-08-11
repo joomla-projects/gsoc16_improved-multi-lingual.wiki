@@ -1,15 +1,18 @@
-1. Component should have a `ROOT/components/<com_componentname>/helpers/association.php`
+1. Component should have a `ROOT/components/<com_componentname>/helpers/association.php` Example [here](https://github.com/joomla/joomla-cms/blob/staging/components/com_content/helpers/association.php)
 
-2. Component using Categories with associations should have the method `getCategoryAssociations` in that helper.
+2. Component using Categories with associations should have the method `getCategoryAssociations` in that helper. Example [here](https://github.com/joomla/joomla-cms/blob/staging/components/com_content/helpers/association.php#L33)
 
-3. Component with associated items should have `$associationsContext` and `$typeAlias` defined in the model concerned.
+3. Component with associated items should have `$associationsContext` and `$typeAlias` defined in the model concerned. Example [here](https://github.com/joomla/joomla-cms/blob/staging/administrator/components/com_content/models/article.php#L35) and [here](https://github.com/joomla/joomla-cms/blob/staging/administrator/components/com_content/models/article.php#L43)
 
-4. Component should have a `ROOT/administrator/components/<com_componentname>/helpers/html/"item".php` with the method `association()`.
+4. Component should have a `ROOT/administrator/components/<com_componentname>/helpers/html/"item".php` with the method `association()`. Example [here](https://github.com/joomla/joomla-cms/blob/staging/administrator/components/com_content/helpers/html/contentadministrator.php#L28)
 
-5. Component should have in back-end specific `modal_associations.php` views for the item, parallel to the edit view. The `view.html.php` should make readonly the catid (when present) when the modal is used.
+5. Component should have in back-end specific `modal_associations.php` views for the item, parallel to the edit view. Example [here](https://github.com/joomla/joomla-cms/tree/staging/administrator/components/com_content/views/article/tmpl)
 
-6. Edit modals have to use `&tmpl=component` by implementing an EDIT functionnality in `ROOT/administrator/components/<com_componentname>/models/fields/modal/<item>`, not only a Select. Example: [here](https://github.com/joomla/joomla-cms/tree/staging/administrator/components/com_content/models/fields/modal)
+6. The item's `view.html.php` should make readonly the language and catid (when present) when the modal is used.
+Example [here](https://github.com/joomla/joomla-cms/blob/staging/administrator/components/com_content/views/article/view.html.php#L61)
 
-7. `ROOT/component/<component_name>/helpers/association.php` needs to load `route.php`:
+7. Edit modals have to use `&tmpl=component` by implementing an EDIT functionnality in `ROOT/administrator/components/<com_componentname>/models/fields/modal/<item>`, not only a Select. Example: [here](https://github.com/joomla/joomla-cms/tree/staging/administrator/components/com_content/models/fields/modal)
+
+8. `ROOT/component/<component_name>/helpers/association.php` needs to load `route.php`:
 `JLoader::register(<ComponentName>'HelperRoute', JPATH_SITE . '/components/<com_componentname>/helpers/route.php');`
 
