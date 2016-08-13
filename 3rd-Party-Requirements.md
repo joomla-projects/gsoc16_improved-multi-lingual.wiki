@@ -11,10 +11,12 @@
 
 6. Edit modals have to use `&tmpl=component` by implementing an EDIT functionnality in `ROOT/administrator/components/<com_componentname>/models/fields/modal/<item>`, not only a Select. Example: [here](https://github.com/joomla/joomla-cms/tree/staging/administrator/components/com_content/models/fields/modal)
 
-7. Associated item must have the following fields: `id, title, alias, language`, these fields can have other names in case the model contains the variable `$_columnAlias`, example:
+7. Associated item must have the following fields: `id, title, alias, language` in order to work, com_associations will also use the following fields if they exist: `ordering, menutype, level, catid, access, published, created_by, checked_out, checked_out_time` the fields mentioned can have other names in case the model contains the variable `$_columnAlias`, example:
+
 ```php
     protected $_columnAlias = array(
-        'title'     => 'name',
         'component_id' => 'id',
+        'title'        => 'name',
+        'created'      => 'created_by',
     );
 ```
