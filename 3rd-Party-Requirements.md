@@ -27,6 +27,12 @@ to do.
     );
 ```
 
+8. Components that support multiple categories context MUST have $categoriesContext (aka extension) in theit item types models. Exmaple:
+
+```php
+    protected $categoriesContext = 'com_mycomponente.myitem1';
+```
+
 #### Frequent Issues
 
 to do
