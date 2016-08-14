@@ -1,3 +1,9 @@
+#### Introduction
+
+to do.
+
+#### Associations Component (com_associations) Requirements
+
 1. Component should have a `ROOT/components/<com_componentname>/helpers/association.php` Example [here](https://github.com/joomla/joomla-cms/blob/staging/components/com_content/helpers/association.php)
 
 2. `ROOT/component/<component_name>/helpers/association.php` needs to load `route.php`:
@@ -20,3 +26,7 @@
         'created'      => 'created_by',
     );
 ```
+
+#### Frequent Issues
+
+to do
