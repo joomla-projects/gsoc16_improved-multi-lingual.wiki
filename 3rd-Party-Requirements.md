@@ -1,6 +1,12 @@
 #### Introduction
 
-to do.
+Besides core components, third party extensions can also have associations and take advantage of the com_associations list view, as well as the side-by-side for better work-flow. Meeting certain requirements, third party extensions will also be listed on the list view's filters, and on the side-by-side as these images exemplify:
+
+List view:
+![image](https://cloud.githubusercontent.com/assets/16468676/17851759/9e7bed24-685b-11e6-9379-c11d6b6a0aaf.png)
+
+Side-by-side:
+![image](https://cloud.githubusercontent.com/assets/16468676/17851854/08a37212-685c-11e6-8ec5-29c3378296bc.png)
 
 #### Associations Component (com_associations) Requirements
 
