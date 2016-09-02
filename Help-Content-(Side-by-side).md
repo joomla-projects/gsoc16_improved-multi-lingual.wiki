@@ -59,7 +59,7 @@ At the top you will see the toolbar, it has two states:
 Besides the toolbar, there are also some buttons present on the target, also with two states like the toolbar, new item and existing item, when there's no target selected there are no buttons present.
 
 - New item
-![image](https://cloud.githubusercontent.com/assets/16468676/18190939/2a126920-70be-11e6-937e-6e994d2df087.png)
+![image](https://cloud.githubusercontent.com/assets/16468676/18191047/3a6eafa8-70bf-11e6-9d58-dd808b618d00.png)
 
 - Existing item
 ![image](https://cloud.githubusercontent.com/assets/16468676/18190945/3663b72e-70be-11e6-8f55-6045802e9e49.png)
